@@ -30,6 +30,10 @@ The open-writing feedback is a transparent rule-based revision checklist, not AI
 - Richer portfolio view
 
 
-## New in v1.2
+## New in v1.3
 
 Professor Quill now recognises short or basic sentences in the Publishing House and provides specific ideas for improving them, including stronger verbs, setting, manner, clauses and sensory details. A model sentence is offered as inspiration while reminding students to keep their own idea.
+
+
+## Professor Quill update (v1.3)
+Professor Quill now responds with warmer, curiosity-led coaching. He celebrates what is working, asks one useful “I wonder…” question, and offers practical ways to grow an idea without rewriting the student’s work. All activities, progress systems and Supabase setup remain unchanged.
