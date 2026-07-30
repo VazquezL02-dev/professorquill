@@ -28,3 +28,8 @@ The open-writing feedback is a transparent rule-based revision checklist, not AI
 - Skill profile based on saved sessions
 - New author ranks and progress display
 - Richer portfolio view
+
+
+## New in v1.2
+
+Professor Quill now recognises short or basic sentences in the Publishing House and provides specific ideas for improving them, including stronger verbs, setting, manner, clauses and sensory details. A model sentence is offered as inspiration while reminding students to keep their own idea.
