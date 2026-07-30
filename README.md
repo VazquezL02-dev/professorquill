@@ -20,3 +20,11 @@ A never-ending Year 5 English writing practice platform connected to the shared 
 
 ## Important
 The open-writing feedback is a transparent rule-based revision checklist, not AI grading. It is designed to prompt revision while preserving teacher judgement.
+
+
+## Version 1.1 additions
+- Rotating daily writing challenge
+- Personal published-book shelf
+- Skill profile based on saved sessions
+- New author ranks and progress display
+- Richer portfolio view
